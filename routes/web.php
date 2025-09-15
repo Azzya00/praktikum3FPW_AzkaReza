@@ -21,3 +21,8 @@ Route::get('/about', function () {
 
 Route::get('/home', [HomeController::class, 'home']);
 Route::get('/mahasiswa', [MahasiswaController::class, 'index']);
+Route::get('/mahasiswa/create', [MahasiswaController::class, 'create'])->name('mahasiswa.create');
+Route::post('/mahasiswa', [MahasiswaController::class, 'store'])->name('mahasiswa.store');
+Route::get('/gallery', function () {
+    return view('gallery');
+})->name('gallery');
